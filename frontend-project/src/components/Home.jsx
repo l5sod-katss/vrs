@@ -41,15 +41,15 @@ function Home() {
               <div className="mt-8 flex gap-4 flex-wrap">
 
                 <Link
-                  to="/dashboard"
+                  to="/login"
                   className="bg-white text-blue-700 px-6 py-3 rounded-xl font-semibold flex items-center gap-2"
                 >
-                  Open Dashboard
+                  Get Started
                   <ArrowRight size={18} />
                 </Link>
 
                 <Link
-                  to="/vehicles"
+                  to="/login"
                   className="border border-white px-6 py-3 rounded-xl"
                 >
                   Browse Vehicles

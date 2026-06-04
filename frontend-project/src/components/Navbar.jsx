@@ -19,11 +19,6 @@ function Navbar() {
       icon: <LayoutDashboard size={20} />
     },
     {
-      name: "Home",
-      path: "/home",
-      icon: <Home size={20} />
-    },
-    {
       name: "Vehicles",
       path: "/vehicles",
       icon: <Car size={20} />

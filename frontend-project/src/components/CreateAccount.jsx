@@ -26,7 +26,7 @@ function CreateAccount() {
       setMessage("Account created successfully");
 
       setTimeout(() => {
-        navigate("/");
+        navigate("/login");
       }, 1500);
 
     } catch (err) {
@@ -142,7 +142,7 @@ function CreateAccount() {
           </span>
 
           <Link
-            to="/"
+            to="/login"
             className="ml-2 text-blue-600 font-semibold"
           >
             Login
